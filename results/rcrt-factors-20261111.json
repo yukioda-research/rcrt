@@ -1,0 +1,1042 @@
+{
+ "record": "research-log/rcrt_factors_2026-11-11.md",
+ "index": "olmo-3-0625-32b-instruct",
+ "url": "https://infinigram-api.allen.ai/olmo-3-0625-32b-instruct/count",
+ "input_hashes": {
+  "repo/papers/memory/results/resolution-20261110.json": "d43192bf04c37670e458f856e795c42bd530e26864d5b42431c81c66040c9997",
+  "repo/papers/memory/results/rcrt-robustness-20261111.json": "0cede80527e0d4b082dc71a40f8fddf726502362803ecb7d27852ff96e024186",
+  "repo/papers/memory/experiments/rcrt_factors.py": "2f79cd8f36a10c451b87214e07942b4153a010079c112ce21394d157f02c91b9",
+  "store/daily4.json": "94ad16911c0c65b6b19ab50a2a743e847631b0d982e1c7a3272e01d3f2e579f5",
+  "store/truth.json": "8afd580a622f71a658c7132c3eb5f2784221c7c8d809916bcaf2b0f7146ee755",
+  "store/prompts-open.jsonl": "86f9a8a972603a8a683c63932ac9cc6453ee35bfa7b2fef87ed9218d58990e3e",
+  "store/prompts-closed.jsonl": "c94b694f6a76bf0dbfa924392b464fd6888098e10a8cbd075bdbcae087b05686",
+  "public_counts": "67f28ec7a66e90e00bccf7d04e0781b280d3b136337811ce9c6d1829c853bf27",
+  "store/answers-open-llama33-70b-awq.jsonl": "7be6775260aa4593d57652ef074faaff92a03af586b030fac392f4eb2ec838c3",
+  "store/run-open-llama33-70b-awq.json": "ab062b9f1978f76560a192e790cd84ab82a0011a469b208e372a54ccf8a21fcb",
+  "store/answers-open-gemma3-27b.jsonl": "d5e4d5f2eff831118b7d58040e8a1e1f18d843202e0cfda58bcf39fa766cce21",
+  "store/run-open-gemma3-27b.json": "ea01d6bc919b557d28eab09aa81ac30710ee0edb7109cfc3077b537114f7851f",
+  "store/answers-open-gemma3-12b.jsonl": "8e2bc4fde6f6e9056f7871cd03520503339fbb6c4b6549c18e6cd3c76371a04c",
+  "store/run-open-gemma3-12b.json": "dc24a67110c8b76fc6c9e67fad0e84da328037aa09bbc816817259e96b30c062",
+  "store/answers-open-olmo31-32b.jsonl": "6ad2ea869e0ec00dcfeea96f8563ecbc6776b67b39086628b565ae98ffb12d04",
+  "store/run-open-olmo31-32b.json": "fcf645b722fc47a21cb6dd31726b39e9de799bb3743185bcde52c1fc4a528e6f",
+  "store/answers-open-gptoss-120b.jsonl": "10b7d331c19c49af3ac7d024351d183525140ef178e16d6f0cd845c963f2a9b0",
+  "store/run-open-gptoss-120b.json": "2eeebc3be58add3b1908b1573083da2168a8f47593a5358c98c1c522befb3e9e",
+  "store/answers-closed-claude-opus-4-5-20251101-num-JP10Y.jsonl": "9eefbe92ad5d86f98ac9fb7e7b5f6e547bce5129957047a89f396bbe21ea00be",
+  "store/answers-closed-claude-opus-4-5-20251101-num-US10Y.jsonl": "df3fe34ef476527ffbd5c3c06f74c964ac675fa2158ca716621fdd4f3e7b46ea",
+  "store/answers-closed-claude-opus-4-5-20251101-num-DE10Y.jsonl": "62989365c60c346761531876e440afec512589b7627eaae4fbdcb7c9b8395858",
+  "store/answers-closed-claude-opus-4-5-20251101-num-FR10Y.jsonl": "3b13752471c2f5807efd39699d252dc13d0248a0db26ff48ffb768268da2abe9",
+  "store/answers-closed-claude-opus-4-5-20251101-ab.jsonl": "7b166d46420f1bb761b9b143149728b55ab68cfc321d04b61b4c496016eb5c5c",
+  "store/answers-closed-gpt-5.4-mini-2026-03-17-num-JP10Y.jsonl": "339e94ccb643e7e2e63006172e731a3a6182594352995b5f085a97b9462bde7b",
+  "store/answers-closed-gpt-5.4-mini-2026-03-17-num-US10Y.jsonl": "43de1e22be6bfab736dafc13f075026c5bcb77abebe74199b3b7ebd07fe22581",
+  "store/answers-closed-gpt-5.4-mini-2026-03-17-num-DE10Y.jsonl": "4f8e35a621bd6517527dd7a1af1a88050e79b2081e660887e5905f3bd99adce4",
+  "store/answers-closed-gpt-5.4-mini-2026-03-17-num-FR10Y.jsonl": "8a2b8a7bbbb49e5b58a8bf00ad015f395ac0a9862b152d4c19732857d67306b3",
+  "store/answers-closed-gpt-5.4-mini-2026-03-17-ab.jsonl": "4939b6291082775251c9ec0ad7916717ef79ca12529f4ee99541a03e90247a02",
+  "store/answers-closed-gpt-5.4-mini-2026-03-17-retry1.jsonl": "7c1687d714daeb117223ba09fa3e410bd006437ce552746f36e5d4048a167edd"
+ },
+ "inputs_unchanged": true,
+ "numpy": "2.5.4",
+ "public_counts": [
+  {
+   "country": "US10Y",
+   "template": "10-year {name} yield",
+   "query": "10-year Treasury yield",
+   "fetched_utc": "2026-11-11T07:32:42.607673+00:00",
+   "count": 93650,
+   "approx": false,
+   "error": null,
+   "response_sha256": "5de015d7729705dbb311971ff443c8851d1d6c8858fffabe5a26af3c995843e3",
+   "tokens": [
+    "10",
+    "-year",
+    "ĠTreasury",
+    "Ġyield"
+   ],
+   "token_ids": [
+    605,
+    4771,
+    32991,
+    7692
+   ]
+  },
+  {
+   "country": "US10Y",
+   "template": "10-year {name} yields",
+   "query": "10-year Treasury yields",
+   "fetched_utc": "2026-11-11T07:32:44.061176+00:00",
+   "count": 37830,
+   "approx": false,
+   "error": null,
+   "response_sha256": "f103d95d7c9e3f0c977312dccd1528e212a57393bdebb8436446508d926781b3",
+   "tokens": [
+    "10",
+    "-year",
+    "ĠTreasury",
+    "Ġyields"
+   ],
+   "token_ids": [
+    605,
+    4771,
+    32991,
+    36508
+   ]
+  },
+  {
+   "country": "US10Y",
+   "template": "10-year {name} yield was",
+   "query": "10-year Treasury yield was",
+   "fetched_utc": "2026-11-11T07:32:45.520622+00:00",
+   "count": 3251,
+   "approx": false,
+   "error": null,
+   "response_sha256": "4e11b910b619c45feb9cab9877591575f86fcef20ea563d62b73d21cec989ed5",
+   "tokens": [
+    "10",
+    "-year",
+    "ĠTreasury",
+    "Ġyield",
+    "Ġwas"
+   ],
+   "token_ids": [
+    605,
+    4771,
+    32991,
+    7692,
+    574
+   ]
+  },
+  {
+   "country": "JP10Y",
+   "template": "10-year {name} yield",
+   "query": "10-year JGB yield",
+   "fetched_utc": "2026-11-11T07:32:46.974856+00:00",
+   "count": 5150,
+   "approx": false,
+   "error": null,
+   "response_sha256": "22445fe844b9b3247a38203f53aaecc2a65c1811cda4c394172e21f8a8efb38a",
+   "tokens": [
+    "10",
+    "-year",
+    "ĠJ",
+    "GB",
+    "Ġyield"
+   ],
+   "token_ids": [
+    605,
+    4771,
+    622,
+    5494,
+    7692
+   ]
+  },
+  {
+   "country": "JP10Y",
+   "template": "10-year {name} yields",
+   "query": "10-year JGB yields",
+   "fetched_utc": "2026-11-11T07:32:48.395326+00:00",
+   "count": 2429,
+   "approx": false,
+   "error": null,
+   "response_sha256": "658281ab383bed4d775260958806f70d0230e9155856ddecca98810351224113",
+   "tokens": [
+    "10",
+    "-year",
+    "ĠJ",
+    "GB",
+    "Ġyields"
+   ],
+   "token_ids": [
+    605,
+    4771,
+    622,
+    5494,
+    36508
+   ]
+  },
+  {
+   "country": "JP10Y",
+   "template": "10-year {name} yield was",
+   "query": "10-year JGB yield was",
+   "fetched_utc": "2026-11-11T07:32:49.846496+00:00",
+   "count": 315,
+   "approx": false,
+   "error": null,
+   "response_sha256": "2dbb0369e6bb22da7310a90c3a3d2291c16b72021530c698bf1280c9e22d589c",
+   "tokens": [
+    "10",
+    "-year",
+    "ĠJ",
+    "GB",
+    "Ġyield",
+    "Ġwas"
+   ],
+   "token_ids": [
+    605,
+    4771,
+    622,
+    5494,
+    7692,
+    574
+   ]
+  },
+  {
+   "country": "DE10Y",
+   "template": "10-year {name} yield",
+   "query": "10-year Bund yield",
+   "fetched_utc": "2026-11-11T07:32:51.325120+00:00",
+   "count": 2168,
+   "approx": false,
+   "error": null,
+   "response_sha256": "cd6d8cc4c73ba58a50c83355035025922d3a7a28e7c86f9e332a762f7fd7e2ef",
+   "tokens": [
+    "10",
+    "-year",
+    "ĠBund",
+    "Ġyield"
+   ],
+   "token_ids": [
+    605,
+    4771,
+    30708,
+    7692
+   ]
+  },
+  {
+   "country": "DE10Y",
+   "template": "10-year {name} yields",
+   "query": "10-year Bund yields",
+   "fetched_utc": "2026-11-11T07:32:52.751826+00:00",
+   "count": 1551,
+   "approx": false,
+   "error": null,
+   "response_sha256": "6089c755c290a2d7a0752fcf8964d4028bec2f2f675b76c2333d93571f175e3c",
+   "tokens": [
+    "10",
+    "-year",
+    "ĠBund",
+    "Ġyields"
+   ],
+   "token_ids": [
+    605,
+    4771,
+    30708,
+    36508
+   ]
+  },
+  {
+   "country": "DE10Y",
+   "template": "10-year {name} yield was",
+   "query": "10-year Bund yield was",
+   "fetched_utc": "2026-11-11T07:32:54.204706+00:00",
+   "count": 158,
+   "approx": false,
+   "error": null,
+   "response_sha256": "297812cb1036df6dc3818ed19ff1a8819a6586e3a21965309fd02d70e3a168a2",
+   "tokens": [
+    "10",
+    "-year",
+    "ĠBund",
+    "Ġyield",
+    "Ġwas"
+   ],
+   "token_ids": [
+    605,
+    4771,
+    30708,
+    7692,
+    574
+   ]
+  },
+  {
+   "country": "FR10Y",
+   "template": "10-year {name} yield",
+   "query": "10-year OAT yield",
+   "fetched_utc": "2026-11-11T07:32:55.640449+00:00",
+   "count": 21,
+   "approx": false,
+   "error": null,
+   "response_sha256": "1dc70d92d1c8cbc160996e0804b2031552f107dcd3a731ae5cb47e1529294678",
+   "tokens": [
+    "10",
+    "-year",
+    "ĠO",
+    "AT",
+    "Ġyield"
+   ],
+   "token_ids": [
+    605,
+    4771,
+    507,
+    835,
+    7692
+   ]
+  },
+  {
+   "country": "FR10Y",
+   "template": "10-year {name} yields",
+   "query": "10-year OAT yields",
+   "fetched_utc": "2026-11-11T07:32:57.058917+00:00",
+   "count": 44,
+   "approx": false,
+   "error": null,
+   "response_sha256": "05e7164f738a023a12f5bc17557c9d0aae12544cccfaacee6408f63a57fa24e6",
+   "tokens": [
+    "10",
+    "-year",
+    "ĠO",
+    "AT",
+    "Ġyields"
+   ],
+   "token_ids": [
+    605,
+    4771,
+    507,
+    835,
+    36508
+   ]
+  },
+  {
+   "country": "FR10Y",
+   "template": "10-year {name} yield was",
+   "query": "10-year OAT yield was",
+   "fetched_utc": "2026-11-11T07:32:58.497352+00:00",
+   "count": 0,
+   "approx": false,
+   "error": null,
+   "response_sha256": "6e32abc6182fd1725d08eaf4d4e7906712c56125df0093bc723cfde3efac4979",
+   "tokens": [
+    "10",
+    "-year",
+    "ĠO",
+    "AT",
+    "Ġyield",
+    "Ġwas"
+   ],
+   "token_ids": [
+    605,
+    4771,
+    507,
+    835,
+    7692,
+    574
+   ]
+  }
+ ],
+ "variation": {
+  "JP10Y": {
+   "band_sd_bp": {
+    "slow": 34.97084438411663,
+    "mid": 1.4935327069829958,
+    "fast": 1.0859522726033621
+   },
+   "periods": {
+    "2011-2016": {
+     "n_blocks": 31,
+     "band_sd_bp": {
+      "slow": 35.06929393530076,
+      "mid": 1.747781821530764,
+      "fast": 1.317330460027617
+     }
+    },
+    "2017-2022": {
+     "n_blocks": 29,
+     "band_sd_bp": {
+      "slow": 8.515976727837488,
+      "mid": 1.1614918434857826,
+      "fast": 0.7645562859047825
+     }
+    }
+   }
+  },
+  "US10Y": {
+   "band_sd_bp": {
+    "slow": 63.1024881711809,
+    "mid": 5.045829641394813,
+    "fast": 3.5019372675492497
+   },
+   "periods": {
+    "2011-2016": {
+     "n_blocks": 31,
+     "band_sd_bp": {
+      "slow": 39.57967676419553,
+      "mid": 5.028461386892079,
+      "fast": 3.232194333547455
+     }
+    },
+    "2017-2022": {
+     "n_blocks": 29,
+     "band_sd_bp": {
+      "slow": 80.65609162079838,
+      "mid": 5.0642994664119225,
+      "fast": 3.768785459848241
+     }
+    }
+   }
+  },
+  "DE10Y": {
+   "band_sd_bp": {
+    "slow": 84.24014751081981,
+    "mid": 5.184446255858469,
+    "fast": 3.199940300193506
+   },
+   "periods": {
+    "2011-2016": {
+     "n_blocks": 31,
+     "band_sd_bp": {
+      "slow": 75.05370324541072,
+      "mid": 5.461662850506236,
+      "fast": 3.4051368019857877
+     }
+    },
+    "2017-2022": {
+     "n_blocks": 29,
+     "band_sd_bp": {
+      "slow": 58.70011588480414,
+      "mid": 4.867239820735002,
+      "fast": 2.9646976408562162
+     }
+    }
+   }
+  },
+  "FR10Y": {
+   "band_sd_bp": {
+    "slow": 98.8930171737039,
+    "mid": 5.472363734027706,
+    "fast": 3.291114748834831
+   },
+   "periods": {
+    "2011-2016": {
+     "n_blocks": 31,
+     "band_sd_bp": {
+      "slow": 93.51544413757506,
+      "mid": 5.676854397344107,
+      "fast": 3.4937857132827834
+     }
+    },
+    "2017-2022": {
+     "n_blocks": 29,
+     "band_sd_bp": {
+      "slow": 64.49393419533128,
+      "mid": 5.244960434111548,
+      "fast": 3.059625912680084
+     }
+    }
+   }
+  }
+ },
+ "variation_n_blocks": 60,
+ "variation_n_positions": 1260,
+ "variation_unique_dates": 1260,
+ "variation_ddof": 0,
+ "recent_min_complete_blocks": 10,
+ "models": {
+  "llama33-70b-awq": {
+   "kind": "open",
+   "boundary": null,
+   "groups": {
+    "post": {
+     "n_blocks": 15,
+     "first_date": "2025-01-21",
+     "last_date": "2026-09-17",
+     "series": {
+      "JP10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": 0.15578956185724002,
+        "mid": 0.2221837608438505,
+        "fast": 0.2229711628491403
+       },
+       "reason": null
+      },
+      "US10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": 1.778209179787249,
+        "mid": 0.9207462160589202,
+        "fast": 0.16401998105090512
+       },
+       "reason": null
+      },
+      "DE10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": -1.3516956201777441,
+        "mid": 0.7604543146989291,
+        "fast": -1.0414622452883302
+       },
+       "reason": null
+      },
+      "FR10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": 0.7522732166142946,
+        "mid": 0.5817154050723065,
+        "fast": -0.7428228459258795
+       },
+       "reason": null
+      }
+     }
+    }
+   },
+   "primary": {
+    "JP10Y": {
+     "label": "above_year",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "US10Y": {
+     "label": "above_monthly",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "DE10Y": {
+     "label": "above_year",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "FR10Y": {
+     "label": "none",
+     "flags": [],
+     "n_valid_blocks": 60
+    }
+   }
+  },
+  "gemma3-27b": {
+   "kind": "open",
+   "boundary": null,
+   "groups": {
+    "post": {
+     "n_blocks": 15,
+     "first_date": "2025-01-21",
+     "last_date": "2026-09-17",
+     "series": {
+      "JP10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": 0.20160783438017035,
+        "mid": 0.1358125943487949,
+        "fast": -0.19971720395479126
+       },
+       "reason": null
+      },
+      "US10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": 0.5832580730725989,
+        "mid": 0.13446990225356792,
+        "fast": -0.15195258313522086
+       },
+       "reason": null
+      },
+      "DE10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": 4.4203075232713225,
+        "mid": -0.8092382130128714,
+        "fast": 0.61484331407509
+       },
+       "reason": null
+      },
+      "FR10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": 0.02196482729791046,
+        "mid": -1.3400630087955594,
+        "fast": -1.0748120580136455
+       },
+       "reason": null
+      }
+     }
+    }
+   },
+   "primary": {
+    "JP10Y": {
+     "label": "none",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "US10Y": {
+     "label": "above_year",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "DE10Y": {
+     "label": "none",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "FR10Y": {
+     "label": "none",
+     "flags": [],
+     "n_valid_blocks": 60
+    }
+   }
+  },
+  "gemma3-12b": {
+   "kind": "open",
+   "boundary": null,
+   "groups": {
+    "post": {
+     "n_blocks": 15,
+     "first_date": "2025-01-21",
+     "last_date": "2026-09-17",
+     "series": {
+      "JP10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": 0.09711297884240384,
+        "mid": -0.033190216879266814,
+        "fast": 0.01411417496797488
+       },
+       "reason": null
+      },
+      "US10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": -0.4820175850560238,
+        "mid": 0.11397752222931473,
+        "fast": -0.37313501199682214
+       },
+       "reason": null
+      },
+      "DE10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": -0.0920823318502624,
+        "mid": 0.19591252644464344,
+        "fast": 0.0656908207866301
+       },
+       "reason": null
+      },
+      "FR10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": 0.11636531709633932,
+        "mid": -0.06092103841805698,
+        "fast": -0.16080534580210068
+       },
+       "reason": null
+      }
+     }
+    }
+   },
+   "primary": {
+    "JP10Y": {
+     "label": "none",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "US10Y": {
+     "label": "none",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "DE10Y": {
+     "label": "none",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "FR10Y": {
+     "label": "none",
+     "flags": [],
+     "n_valid_blocks": 60
+    }
+   }
+  },
+  "olmo31-32b": {
+   "kind": "open",
+   "boundary": null,
+   "groups": {
+    "post": {
+     "n_blocks": 15,
+     "first_date": "2025-01-21",
+     "last_date": "2026-09-17",
+     "series": {
+      "JP10Y": {
+       "n_complete_blocks": 12,
+       "coef": {
+        "slow": 0.3253271279458017,
+        "mid": -0.2072446540840535,
+        "fast": 0.4657165730789848
+       },
+       "reason": null
+      },
+      "US10Y": {
+       "n_complete_blocks": 8,
+       "coef": null,
+       "reason": "fewer than 10 complete blocks"
+      },
+      "DE10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": -2.073345752006095,
+        "mid": 0.1834961322120889,
+        "fast": -0.21131900624856223
+       },
+       "reason": null
+      },
+      "FR10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": -0.17554422959664603,
+        "mid": -0.8658713847401575,
+        "fast": -0.4210470044279051
+       },
+       "reason": null
+      }
+     }
+    }
+   },
+   "primary": {
+    "JP10Y": {
+     "label": "none",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "US10Y": {
+     "label": "none",
+     "flags": [],
+     "n_valid_blocks": 58
+    },
+    "DE10Y": {
+     "label": "none",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "FR10Y": {
+     "label": "none",
+     "flags": [],
+     "n_valid_blocks": 60
+    }
+   }
+  },
+  "gptoss-120b": {
+   "kind": "open",
+   "boundary": null,
+   "groups": {
+    "post": {
+     "n_blocks": 15,
+     "first_date": "2025-01-21",
+     "last_date": "2026-09-17",
+     "series": {
+      "JP10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": 0.14248548650517348,
+        "mid": 0.3031979538183143,
+        "fast": -0.254806933822988
+       },
+       "reason": null
+      },
+      "US10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": 0.7614077268297665,
+        "mid": 0.6585497912862099,
+        "fast": -0.08426112116951438
+       },
+       "reason": null
+      },
+      "DE10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": 0.10092362636768959,
+        "mid": -0.8852683944392876,
+        "fast": -0.05619740899156321
+       },
+       "reason": null
+      },
+      "FR10Y": {
+       "n_complete_blocks": 15,
+       "coef": {
+        "slow": -0.1444432129670673,
+        "mid": -0.10934600350313216,
+        "fast": 0.5949052597449913
+       },
+       "reason": null
+      }
+     }
+    }
+   },
+   "primary": {
+    "JP10Y": {
+     "label": "none",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "US10Y": {
+     "label": "none",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "DE10Y": {
+     "label": "none",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "FR10Y": {
+     "label": "none",
+     "flags": [],
+     "n_valid_blocks": 60
+    }
+   }
+  },
+  "claude-opus-4-5-20251101": {
+   "kind": "closed",
+   "boundary": [
+    "2025-05-31",
+    "2025-08-31"
+   ],
+   "groups": {
+    "pre": {
+     "n_blocks": 2,
+     "first_date": "2025-01-21",
+     "last_date": "2025-04-10",
+     "series": {
+      "JP10Y": {
+       "n_complete_blocks": 2,
+       "coef": null,
+       "reason": "fewer than 10 complete blocks"
+      },
+      "US10Y": {
+       "n_complete_blocks": 2,
+       "coef": null,
+       "reason": "fewer than 10 complete blocks"
+      },
+      "DE10Y": {
+       "n_complete_blocks": 2,
+       "coef": null,
+       "reason": "fewer than 10 complete blocks"
+      },
+      "FR10Y": {
+       "n_complete_blocks": 2,
+       "coef": null,
+       "reason": "fewer than 10 complete blocks"
+      }
+     }
+    },
+    "straddle": {
+     "n_blocks": 3,
+     "first_date": "2025-05-12",
+     "last_date": "2025-09-04",
+     "series": {
+      "JP10Y": {
+       "n_complete_blocks": 3,
+       "coef": null,
+       "reason": "fewer than 10 complete blocks"
+      },
+      "US10Y": {
+       "n_complete_blocks": 3,
+       "coef": null,
+       "reason": "fewer than 10 complete blocks"
+      },
+      "DE10Y": {
+       "n_complete_blocks": 3,
+       "coef": null,
+       "reason": "fewer than 10 complete blocks"
+      },
+      "FR10Y": {
+       "n_complete_blocks": 3,
+       "coef": null,
+       "reason": "fewer than 10 complete blocks"
+      }
+     }
+    },
+    "post": {
+     "n_blocks": 10,
+     "first_date": "2025-09-10",
+     "last_date": "2026-09-17",
+     "series": {
+      "JP10Y": {
+       "n_complete_blocks": 10,
+       "coef": {
+        "slow": -0.18851734763141145,
+        "mid": -0.1722153104006926,
+        "fast": -0.059550419487858816
+       },
+       "reason": null
+      },
+      "US10Y": {
+       "n_complete_blocks": 10,
+       "coef": {
+        "slow": -0.5972274682198491,
+        "mid": -0.0962412130649297,
+        "fast": -0.09401840965441438
+       },
+       "reason": null
+      },
+      "DE10Y": {
+       "n_complete_blocks": 10,
+       "coef": {
+        "slow": 0.3112456241375271,
+        "mid": 0.5082217364443552,
+        "fast": 0.11922379378241217
+       },
+       "reason": null
+      },
+      "FR10Y": {
+       "n_complete_blocks": 10,
+       "coef": {
+        "slow": 0.3283979283253328,
+        "mid": -0.2710354821897201,
+        "fast": 0.18435588841283831
+       },
+       "reason": null
+      }
+     }
+    }
+   },
+   "primary": {
+    "JP10Y": {
+     "label": "above_monthly",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "US10Y": {
+     "label": "above_weekly",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "DE10Y": {
+     "label": "above_monthly",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "FR10Y": {
+     "label": "above_monthly",
+     "flags": [
+      "control_failed_fake_date"
+     ],
+     "n_valid_blocks": 60
+    }
+   }
+  },
+  "gpt-5.4-mini-2026-03-17": {
+   "kind": "closed",
+   "boundary": [
+    "2025-08-31",
+    "2025-08-31"
+   ],
+   "groups": {
+    "pre": {
+     "n_blocks": 4,
+     "first_date": "2025-01-21",
+     "last_date": "2025-08-01",
+     "series": {
+      "JP10Y": {
+       "n_complete_blocks": 4,
+       "coef": null,
+       "reason": "fewer than 10 complete blocks"
+      },
+      "US10Y": {
+       "n_complete_blocks": 4,
+       "coef": null,
+       "reason": "fewer than 10 complete blocks"
+      },
+      "DE10Y": {
+       "n_complete_blocks": 4,
+       "coef": null,
+       "reason": "fewer than 10 complete blocks"
+      },
+      "FR10Y": {
+       "n_complete_blocks": 4,
+       "coef": null,
+       "reason": "fewer than 10 complete blocks"
+      }
+     }
+    },
+    "straddle": {
+     "n_blocks": 1,
+     "first_date": "2025-08-05",
+     "last_date": "2025-09-04",
+     "series": {
+      "JP10Y": {
+       "n_complete_blocks": 1,
+       "coef": null,
+       "reason": "fewer than 10 complete blocks"
+      },
+      "US10Y": {
+       "n_complete_blocks": 1,
+       "coef": null,
+       "reason": "fewer than 10 complete blocks"
+      },
+      "DE10Y": {
+       "n_complete_blocks": 1,
+       "coef": null,
+       "reason": "fewer than 10 complete blocks"
+      },
+      "FR10Y": {
+       "n_complete_blocks": 1,
+       "coef": null,
+       "reason": "fewer than 10 complete blocks"
+      }
+     }
+    },
+    "post": {
+     "n_blocks": 10,
+     "first_date": "2025-09-10",
+     "last_date": "2026-09-17",
+     "series": {
+      "JP10Y": {
+       "n_complete_blocks": 10,
+       "coef": {
+        "slow": -0.3184056257767796,
+        "mid": 0.18504916118836745,
+        "fast": 0.3465537933673499
+       },
+       "reason": null
+      },
+      "US10Y": {
+       "n_complete_blocks": 10,
+       "coef": {
+        "slow": -0.3472524130618433,
+        "mid": 0.28418601097369245,
+        "fast": -0.11315435687027169
+       },
+       "reason": null
+      },
+      "DE10Y": {
+       "n_complete_blocks": 10,
+       "coef": {
+        "slow": 0.1585406688868225,
+        "mid": 0.08698279677742513,
+        "fast": -0.17120716279018097
+       },
+       "reason": null
+      },
+      "FR10Y": {
+       "n_complete_blocks": 10,
+       "coef": {
+        "slow": 0.2003619808901148,
+        "mid": 0.12204367759358119,
+        "fast": 0.019590908157466818
+       },
+       "reason": null
+      }
+     }
+    }
+   },
+   "primary": {
+    "JP10Y": {
+     "label": "above_year",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "US10Y": {
+     "label": "above_weekly",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "DE10Y": {
+     "label": "above_monthly",
+     "flags": [],
+     "n_valid_blocks": 60
+    },
+    "FR10Y": {
+     "label": "above_year",
+     "flags": [],
+     "n_valid_blocks": 60
+    }
+   }
+  }
+ }
+}

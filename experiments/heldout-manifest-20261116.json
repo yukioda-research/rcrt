@@ -1,0 +1,312 @@
+{
+ "spec": "heldout-dates-plan-20261116.md",
+ "spec_sha256": "65fdeed51369179223839a2f9a0ad8dc11fc18ccfb77361ea5edb03ce050cca9",
+ "seed": 20261116,
+ "window": [
+  "2011-01-01",
+  "2024-12-31"
+ ],
+ "target_blocks": 40,
+ "minimum_blocks": 30,
+ "attempts": 200,
+ "target_reached": true,
+ "n_blocks": 40,
+ "n_candidates": 1124,
+ "block_starts": [
+  278,
+  302,
+  373,
+  485,
+  697,
+  871,
+  923,
+  1115,
+  1353,
+  1376,
+  1611,
+  1891,
+  1937,
+  1964,
+  1989,
+  2070,
+  2140,
+  2214,
+  2242,
+  2275,
+  2326,
+  2468,
+  2738,
+  2833,
+  2967,
+  3002,
+  3046,
+  3080,
+  3105,
+  3137,
+  3160,
+  3195,
+  3230,
+  3268,
+  3296,
+  3325,
+  3348,
+  3380,
+  3436,
+  3459
+ ],
+ "first_dates": [
+  "2011-03-10",
+  "2011-04-14",
+  "2011-08-04",
+  "2012-01-27",
+  "2012-12-17",
+  "2013-09-18",
+  "2013-12-06",
+  "2014-10-08",
+  "2015-10-20",
+  "2015-11-25",
+  "2016-12-01",
+  "2018-02-15",
+  "2018-04-26",
+  "2018-06-12",
+  "2018-07-19",
+  "2018-11-19",
+  "2019-03-15",
+  "2019-07-16",
+  "2019-08-26",
+  "2019-10-17",
+  "2020-01-14",
+  "2020-08-25",
+  "2021-10-22",
+  "2022-03-23",
+  "2022-10-18",
+  "2022-12-12",
+  "2023-02-17",
+  "2023-04-13",
+  "2023-05-25",
+  "2023-07-13",
+  "2023-08-17",
+  "2023-10-10",
+  "2023-11-30",
+  "2024-02-01",
+  "2024-03-15",
+  "2024-05-02",
+  "2024-06-07",
+  "2024-07-26",
+  "2024-10-21",
+  "2024-11-25"
+ ],
+ "last_dates": [
+  "2011-04-08",
+  "2011-05-20",
+  "2011-09-01",
+  "2012-02-27",
+  "2013-01-25",
+  "2013-10-18",
+  "2014-01-16",
+  "2014-11-07",
+  "2015-11-19",
+  "2015-12-29",
+  "2017-01-04",
+  "2018-03-16",
+  "2018-06-01",
+  "2018-07-11",
+  "2018-08-16",
+  "2018-12-20",
+  "2019-04-15",
+  "2019-08-14",
+  "2019-09-26",
+  "2019-11-19",
+  "2020-02-13",
+  "2020-09-25",
+  "2021-11-24",
+  "2022-04-22",
+  "2022-11-17",
+  "2023-01-13",
+  "2023-03-22",
+  "2023-05-18",
+  "2023-06-26",
+  "2023-08-14",
+  "2023-09-15",
+  "2023-11-08",
+  "2024-01-04",
+  "2024-03-05",
+  "2024-04-17",
+  "2024-06-04",
+  "2024-07-09",
+  "2024-08-26",
+  "2024-11-20",
+  "2024-12-27"
+ ],
+ "n_blocks_before_gap_split": 24,
+ "gap_split": "2022-10-01",
+ "overlap_with_primary_dates": 0,
+ "overlap_with_earlier_questions": {
+  "dates_in_blocks": 840,
+  "asked_before": 276,
+  "n_earlier_dates": 2085
+ },
+ "calendar_gap_days": {
+  "1": 599,
+  "2": 18,
+  "3": 123,
+  "4": 41,
+  "5": 12,
+  "6": 3,
+  "7": 4
+ },
+ "n_per_model": 3360,
+ "primary_manifest_sha256": "73a6b959bd1bdd2f17c212294d850c9b73c1aead0a7b929fd1ecfcf7f6c4989b",
+ "daily4_sha256": "94ad16911c0c65b6b19ab50a2a743e847631b0d982e1c7a3272e01d3f2e579f5",
+ "truth_sha256": "0b9366a61921724a4d17d3a280c23c824ab8cb5b92df5f5f9541c43fbabe2901",
+ "prompts_closed_sha256": "3d9861da7c961ab08b01cd0360b1da3abd24d7d11ae74104a5a78d8e65cb10b9",
+ "prompts_open_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "closed_models": {
+  "claude-opus-4-5-20251101": {
+   "provider": "anthropic",
+   "settings": {},
+   "max_output_tokens": 128,
+   "price_in_out": [
+    2.5,
+    12.5
+   ],
+   "boundary": [
+    "2025-05-31",
+    "2025-08-31"
+   ]
+  },
+  "gpt-5.4-mini-2026-03-17": {
+   "provider": "openai",
+   "settings": {
+    "reasoning": {
+     "effort": "low"
+    }
+   },
+   "max_output_tokens": 512,
+   "price_in_out": [
+    0.375,
+    2.25
+   ],
+   "boundary": [
+    "2025-08-31",
+    "2025-08-31"
+   ]
+  }
+ },
+ "resend_rounds": 1,
+ "cap_usd": {
+  "anthropic": 6.0,
+  "openai": 3.0
+ },
+ "closed_send_approved": {
+  "anthropic": true,
+  "openai": true
+ },
+ "cost_bound_usd": {
+  "claude-opus-4-5-20251101": {
+   "num-JP10Y": {
+    "n": 840,
+    "input_tokens_bound": 506520,
+    "output_tokens_bound": 107520,
+    "price_in_out": [
+     2.5,
+     12.5
+    ],
+    "max_usd": 2.62,
+    "request_hash": "b3e20d8ddc66927e26b3842cd6d575dcd80be7978551b2fba53542fb45c5c69c"
+   },
+   "num-US10Y": {
+    "n": 840,
+    "input_tokens_bound": 508200,
+    "output_tokens_bound": 107520,
+    "price_in_out": [
+     2.5,
+     12.5
+    ],
+    "max_usd": 2.62,
+    "request_hash": "759a615e4cd5166e8f057b83de7d94dadbcdd8053cb930739c0f537a7e61f2e7"
+   },
+   "num-DE10Y": {
+    "n": 840,
+    "input_tokens_bound": 509040,
+    "output_tokens_bound": 107520,
+    "price_in_out": [
+     2.5,
+     12.5
+    ],
+    "max_usd": 2.62,
+    "request_hash": "6c92cf015633fdf9c9c2a95b5353a6ad04121b9f57945c4451714b2d95221ac7"
+   },
+   "num-FR10Y": {
+    "n": 840,
+    "input_tokens_bound": 507360,
+    "output_tokens_bound": 107520,
+    "price_in_out": [
+     2.5,
+     12.5
+    ],
+    "max_usd": 2.62,
+    "request_hash": "d7d8e62b0b0aff7ba55fbe2a48aa762a6b5a8d22d5740827bcfea0aac276d1f9"
+   }
+  },
+  "gpt-5.4-mini-2026-03-17": {
+   "num-JP10Y": {
+    "n": 840,
+    "input_tokens_bound": 530040,
+    "output_tokens_bound": 430080,
+    "price_in_out": [
+     0.375,
+     2.25
+    ],
+    "max_usd": 1.17,
+    "request_hash": "430afc217df41ee586491b723a8dc30b9dabcdabaa0c2b8297666edb7b557f2a"
+   },
+   "num-US10Y": {
+    "n": 840,
+    "input_tokens_bound": 531720,
+    "output_tokens_bound": 430080,
+    "price_in_out": [
+     0.375,
+     2.25
+    ],
+    "max_usd": 1.17,
+    "request_hash": "602467afe98f53fcab6718ddbacdf046e6ff4534ee607b1c4665489f48274838"
+   },
+   "num-DE10Y": {
+    "n": 840,
+    "input_tokens_bound": 532560,
+    "output_tokens_bound": 430080,
+    "price_in_out": [
+     0.375,
+     2.25
+    ],
+    "max_usd": 1.17,
+    "request_hash": "7e27d031ad8353d3fd48850d83035f7ae6f7b03566fee050baa50e5ab0580550"
+   },
+   "num-FR10Y": {
+    "n": 840,
+    "input_tokens_bound": 530880,
+    "output_tokens_bound": 430080,
+    "price_in_out": [
+     0.375,
+     2.25
+    ],
+    "max_usd": 1.17,
+    "request_hash": "de9b7f9af6cff0fac7fc564efd8a8f73d104216affa077cad66e860cb45bfbb0"
+   }
+  }
+ },
+ "window_minutes": {
+  "no_new_send": 80,
+  "cancel": 90,
+  "window": 120
+ },
+ "bootstrap": {
+  "main": 20000,
+  "aux": 2000,
+  "seed": 20261117
+ },
+ "analysis_code_sha256": "dd47ff974eba1cdfdc69b60dc713b9971688a57a5a281fb22e551fd862cef1f0",
+ "scoring_code_sha256": "ed40ed5bee68efde5ae987fcea6d05dc9d2310010285ac7ae3ca09185dafb272",
+ "critical_review_code_sha256": "2d1120105a0578ecb653c0a064a6aa015120ad9fef0d4d52865a847d9de11826"
+}

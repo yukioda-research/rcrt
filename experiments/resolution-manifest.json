@@ -1,0 +1,275 @@
+{
+ "spec": "resolution-plan-20261110.md",
+ "seed": 20261202,
+ "daily4_sha256": "94ad16911c0c65b6b19ab50a2a743e847631b0d982e1c7a3272e01d3f2e579f5",
+ "daily4_meta": {
+  "JP10Y": {
+   "path": "EXTERNAL_INPUT/YIELD_JP_10Y.parquet",
+   "sha256": "304f996bb77d28909b6f3336a3ee88d4fa3bf7679829b0f55161565304a2056e",
+   "sha256_after_read": "304f996bb77d28909b6f3336a3ee88d4fa3bf7679829b0f55161565304a2056e",
+   "rows": 4121
+  },
+  "US10Y": {
+   "path": "EXTERNAL_INPUT/YIELD_US_10Y.parquet",
+   "sha256": "105fd40e722854b9a9d1b24a03bd4e3b1c3a21808a669ad00c20484861830896",
+   "sha256_after_read": "105fd40e722854b9a9d1b24a03bd4e3b1c3a21808a669ad00c20484861830896",
+   "rows": 4215
+  },
+  "DE10Y": {
+   "path": "EXTERNAL_INPUT/YIELD_DE_10Y.parquet",
+   "sha256": "22913599d687c7cb681d8de0f039c6dcb2d72f757b5ddfdf949626acac237618",
+   "sha256_after_read": "22913599d687c7cb681d8de0f039c6dcb2d72f757b5ddfdf949626acac237618",
+   "rows": 4281
+  },
+  "FR10Y": {
+   "path": "EXTERNAL_INPUT/YIELD_FR_10Y.parquet",
+   "sha256": "c8d59147d1454b2b9a86afd019eeae0509f4732d17876efbd56d020b049cdf17",
+   "sha256_after_read": "c8d59147d1454b2b9a86afd019eeae0509f4732d17876efbd56d020b049cdf17",
+   "rows": 4313
+  }
+ },
+ "truth_sha256": "8afd580a622f71a658c7132c3eb5f2784221c7c8d809916bcaf2b0f7146ee755",
+ "prompts_open_sha256": "86f9a8a972603a8a683c63932ac9cc6453ee35bfa7b2fef87ed9218d58990e3e",
+ "prompts_closed_sha256": "c94b694f6a76bf0dbfa924392b464fd6888098e10a8cbd075bdbcae087b05686",
+ "n_per_model": 7380,
+ "n_numeric": 6300,
+ "n_two_choice": 1080,
+ "blocks": {
+  "pre": 60,
+  "recent": 15,
+  "two_choice": 15,
+  "first_dates": [
+   "2011-06-22",
+   "2011-09-02",
+   "2011-10-26",
+   "2012-03-02",
+   "2012-04-18",
+   "2012-06-08",
+   "2012-07-23",
+   "2012-09-13",
+   "2012-11-06",
+   "2013-01-31",
+   "2013-03-14",
+   "2013-06-28",
+   "2013-08-02",
+   "2013-11-05",
+   "2014-02-05",
+   "2014-04-07",
+   "2014-05-27",
+   "2014-07-10",
+   "2014-08-13",
+   "2015-01-07",
+   "2015-02-13",
+   "2015-04-10",
+   "2015-05-18",
+   "2015-07-22",
+   "2015-09-04",
+   "2016-01-08",
+   "2016-02-26",
+   "2016-04-01",
+   "2016-05-11",
+   "2016-08-08",
+   "2016-09-27",
+   "2017-01-11",
+   "2017-03-10",
+   "2017-04-21",
+   "2017-06-19",
+   "2017-08-04",
+   "2017-09-20",
+   "2017-11-06",
+   "2017-12-14",
+   "2018-03-23",
+   "2018-08-17",
+   "2018-09-25",
+   "2019-01-18",
+   "2019-04-18",
+   "2019-06-13",
+   "2020-02-21",
+   "2020-04-03",
+   "2020-06-17",
+   "2020-07-21",
+   "2020-10-14",
+   "2020-12-23",
+   "2021-03-04",
+   "2021-05-13",
+   "2021-06-30",
+   "2021-09-03",
+   "2021-12-02",
+   "2022-02-09",
+   "2022-06-01",
+   "2022-07-14",
+   "2022-09-01",
+   "2025-01-21",
+   "2025-03-12",
+   "2025-05-12",
+   "2025-07-02",
+   "2025-08-05",
+   "2025-09-10",
+   "2025-10-16",
+   "2025-12-01",
+   "2026-01-08",
+   "2026-02-13",
+   "2026-03-30",
+   "2026-05-12",
+   "2026-06-11",
+   "2026-07-16",
+   "2026-08-19"
+  ]
+ },
+ "overlap_with_earlier_questions": {
+  "dates_in_blocks": 1575,
+  "asked_before": 846,
+  "n_earlier_dates": 2085
+ },
+ "calendar_gap_days": {
+  "1": 1128,
+  "2": 29,
+  "3": 236,
+  "4": 82,
+  "5": 17,
+  "6": 5,
+  "7": 2,
+  "11": 1
+ },
+ "open_models": {
+  "llama33-70b-awq": [
+   "casperhansen/llama-3.3-70b-instruct-awq",
+   "64d255621f40b42adaf6d1f32a47e1d4534c0f14",
+   0
+  ],
+  "gemma3-27b": [
+   "unsloth/gemma-3-27b-it",
+   "7a5a3053dbd5d1d58e48159e87b9df2fc545a49a",
+   0
+  ],
+  "gemma3-12b": [
+   "unsloth/gemma-3-12b-it",
+   "9478e665381f42974aa06177b019352fb6291876",
+   0
+  ],
+  "olmo31-32b": [
+   "allenai/Olmo-3.1-32B-Instruct",
+   "ac0587e4a7744a551c059d8cd17ba220bc940dae",
+   0
+  ],
+  "gptoss-120b": [
+   "openai/gpt-oss-120b",
+   "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+   4096
+  ]
+ },
+ "closed_models": {
+  "claude-opus-4-5-20251101": {
+   "provider": "anthropic",
+   "settings": {},
+   "max_output_tokens": 128,
+   "price_in_out": [
+    2.5,
+    12.5
+   ],
+   "boundary": [
+    "2025-05-31",
+    "2025-08-31"
+   ]
+  },
+  "gpt-5.5-2026-04-23": {
+   "provider": "openai",
+   "settings": {
+    "reasoning": {
+     "effort": "none"
+    }
+   },
+   "max_output_tokens": 128,
+   "price_in_out": [
+    5.0,
+    30.0
+   ],
+   "boundary": [
+    "2025-12-01",
+    "2025-12-01"
+   ]
+  },
+  "gpt-5.4-mini-2026-03-17": {
+   "provider": "openai",
+   "settings": {
+    "reasoning": {
+     "effort": "low"
+    }
+   },
+   "max_output_tokens": 512,
+   "price_in_out": [
+    0.375,
+    2.25
+   ],
+   "boundary": [
+    "2025-08-31",
+    "2025-08-31"
+   ]
+  }
+ },
+ "cap_usd": {
+  "anthropic": 30.0,
+  "openai": 80.0
+ },
+ "closed_send_approved": {
+  "anthropic": true,
+  "openai": true
+ },
+ "cost_bound_usd": {
+  "claude-opus-4-5-20251101": {
+   "num-JP10Y": 4.9,
+   "num-US10Y": 4.91,
+   "num-DE10Y": 4.91,
+   "num-FR10Y": 4.9,
+   "ab": 3.35
+  },
+  "gpt-5.5-2026-04-23": {
+   "num-JP10Y": 10.99,
+   "num-US10Y": 11.01,
+   "num-DE10Y": 11.01,
+   "num-FR10Y": 11.0,
+   "ab": 7.55
+  },
+  "gpt-5.4-mini-2026-03-17": {
+   "num-JP10Y": 2.19,
+   "num-US10Y": 2.19,
+   "num-DE10Y": 2.19,
+   "num-FR10Y": 2.19,
+   "ab": 1.51
+  }
+ },
+ "cost_bound_first_round_by_provider": {
+  "anthropic": 22.97,
+  "openai": 61.83
+ },
+ "closed_send_rule": "owner's decision 2026-11-10: three dated models; one batch at a time; settled cost plus unsettled bounds plus the next batch must stay within cap_usd and within the credit balance recorded on the cost issue",
+ "recent_blocks_after_boundary": {
+  "claude-opus-4-5-20251101": 10,
+  "gpt-5.5-2026-04-23": 7,
+  "gpt-5.4-mini-2026-03-17": 10
+ },
+ "settings_amendment_20261112": {
+  "model": "gpt-5.5-2026-04-23",
+  "before": {
+   "settings": {
+    "reasoning": {
+     "effort": "low"
+    }
+   },
+   "max_output_tokens": 768,
+   "price_in_out": [
+    2.5,
+    15.0
+   ],
+   "cost_bound_usd": {
+    "num-JP10Y": 20.61,
+    "num-US10Y": 20.62,
+    "num-DE10Y": 20.63,
+    "num-FR10Y": 20.62,
+    "ab": 14.14
+   }
+  },
+  "reason": "owner's decision 2026-11-12 before any gpt-5.5 answer in this comparison: lowest reasoning the API accepts per model (ADR 0056); cost",
+  "spec": "resolution-plan-20261110.md (amendment of 2026-11-12, before sending)"
+ }
+}

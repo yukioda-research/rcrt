@@ -1,0 +1,308 @@
+{
+  "format": 2,
+  "public_release_authorized": false,
+  "reference_series_included": false,
+  "reference_values_in_figure_example": 42,
+  "raw_provider_responses_included": false,
+  "parsed_model_answers_included": false,
+  "files": {
+    "LICENSE": {
+      "sha256": "5b00b714a9c8633e7e0ec137a91a21ca53ffabf1ae163e1880756a20f538adf8"
+    },
+    "README.md": {
+      "sha256": "649879d7e1f8015820fc66260e23fdb9206c4114eeff7bf3241179084e878b91"
+    },
+    "experiments/closed_contrasts.py": {
+      "sha256": "c5221ac3b10821b19c2f231870ebb5b8f114f7387f35423785e8404cb55cbae7",
+      "source_sha256": "c5221ac3b10821b19c2f231870ebb5b8f114f7387f35423785e8404cb55cbae7",
+      "transformations": []
+    },
+    "experiments/critical-review-plan-20261115.md": {
+      "sha256": "cc5cd8f6aa0bc3c0148180cfa22ccd5223155c77423d7dc3eaa7f6f0683b43a9",
+      "source_sha256": "cc5cd8f6aa0bc3c0148180cfa22ccd5223155c77423d7dc3eaa7f6f0683b43a9",
+      "transformations": []
+    },
+    "experiments/critical_review.py": {
+      "sha256": "96eaa4475fb0454e22b646825ab09e803a511ddc3d324d0618d75c7f2de43f67",
+      "source_sha256": "96eaa4475fb0454e22b646825ab09e803a511ddc3d324d0618d75c7f2de43f67",
+      "transformations": []
+    },
+    "experiments/daily_change.py": {
+      "sha256": "c44c2dc964e6b53e80ca7f79f00ba81df6367f2457e3d9dfd642c82ffe17ce7e",
+      "source_sha256": "5d12e7faecb4e0948a353fc4ba5eb91b26f00a7a358c26f0434d3b5b81354aaf",
+      "transformations": [
+        "working names of files, modules and layouts replaced with neutral names"
+      ]
+    },
+    "experiments/encompassing_gpt55.py": {
+      "sha256": "1a785ea93a45730351617d812814db53867bf85bdb6de572fd606e9840b473dd",
+      "source_sha256": "1a785ea93a45730351617d812814db53867bf85bdb6de572fd606e9840b473dd",
+      "transformations": []
+    },
+    "experiments/encompassing_rcrt.py": {
+      "sha256": "4c21df346e441ce9ada75cacf7aeedeb278a7cc62710aef1beed6fcd62456d58",
+      "source_sha256": "a0a16971db3209ad591bc75d0cb51f221fc108966a3eaf38d8cc437924453c5b",
+      "transformations": [
+        "working names of files, modules and layouts replaced with neutral names"
+      ]
+    },
+    "experiments/gpt55_sensitivity.py": {
+      "sha256": "08c684ca84404bf1736d7e3553a10ae5925e9e88aaaf205052911695f064c0fa",
+      "source_sha256": "b7154e0382c25277b8f831c5ca060a4818eeb26b0e9ac63ece385a27a74df4ea",
+      "transformations": [
+        "working names of files, modules and layouts replaced with neutral names"
+      ]
+    },
+    "experiments/heldout-manifest-20261116.json": {
+      "sha256": "a8901a40bcaea7c69410687b594358a1620043eec522d8e162dcb61c4b4fc4c2",
+      "source_sha256": "a8901a40bcaea7c69410687b594358a1620043eec522d8e162dcb61c4b4fc4c2",
+      "transformations": []
+    },
+    "experiments/heldout_dates.py": {
+      "sha256": "4c0a837956f04abd5d583ba25dc6373abf0188fc8f584df9223ef24bb454efce",
+      "source_sha256": "1578c8d3b13aaa302023712c4c6acb05c7cde251484e6b806a61c39f5c38c742",
+      "transformations": [
+        "working names of files, modules and layouts replaced with neutral names"
+      ]
+    },
+    "experiments/matched-fwl-extra-plan-20261124.md": {
+      "sha256": "fb81ded172d5961196ce6d4993b02ca4a58336f4bcfcaa0f042a632322273caa",
+      "source_sha256": "fb81ded172d5961196ce6d4993b02ca4a58336f4bcfcaa0f042a632322273caa",
+      "transformations": []
+    },
+    "experiments/matched_fwl.py": {
+      "sha256": "b8da12076bfa160786a13e6ff1b34e8b27d19b4519db7c985f7a73e51f8eb4d1",
+      "source_sha256": "b8da12076bfa160786a13e6ff1b34e8b27d19b4519db7c985f7a73e51f8eb4d1",
+      "transformations": []
+    },
+    "experiments/reference-digests.json": {
+      "sha256": "949cd62b76b9114284b65d2519c802b1892196f3738dc4072d72115394832351",
+      "source_sha256": "949cd62b76b9114284b65d2519c802b1892196f3738dc4072d72115394832351",
+      "transformations": []
+    },
+    "experiments/reference_fetch.py": {
+      "sha256": "1c2a9fe9c37cf54ae9e3b79ba0b9c89420b52e435e69f597854e7005b4b09eb9",
+      "source_sha256": "1c2a9fe9c37cf54ae9e3b79ba0b9c89420b52e435e69f597854e7005b4b09eb9",
+      "transformations": []
+    },
+    "experiments/resolution-manifest.json": {
+      "sha256": "dda6b8b9a01ca13782747ddda933f193e43c608b9ab6e9209a6bbca4cadfd850",
+      "source_sha256": "73a6b959bd1bdd2f17c212294d850c9b73c1aead0a7b929fd1ecfcf7f6c4989b",
+      "transformations": [
+        "external input paths and direct Git revision identifiers replaced with anonymous placeholders"
+      ]
+    },
+    "experiments/resolution.py": {
+      "sha256": "660ba255383620ae2d9f2274e53aaa4a9da0f87df1a905f789ca6a44049e2ff2",
+      "source_sha256": "dd47ff974eba1cdfdc69b60dc713b9971688a57a5a281fb22e551fd862cef1f0",
+      "transformations": [
+        "unused local MDP acquisition path replaced with anonymous placeholder"
+      ]
+    },
+    "experiments/revision-plan-20261116.md": {
+      "sha256": "fd8720323626e0ee4dc04a5e280d8f17cb7d411475604891e3023e9e5321c6ad",
+      "source_sha256": "f77c5163d6d761ce17f47240124bdc6ac751d89e5c94fb0b8963b525d3ce724f",
+      "transformations": [
+        "working names of files, modules and layouts replaced with neutral names"
+      ]
+    },
+    "experiments/revision_analyses.py": {
+      "sha256": "d963e5a61e621784cabbb288a252050bdc1bdbd242aebfa72106379c1939b00d",
+      "source_sha256": "bd90a4eae1738e17c0b914dd303b6f5c19b2914cd25ef49cfdda8c6a3669942b",
+      "transformations": [
+        "working names of files, modules and layouts replaced with neutral names"
+      ]
+    },
+    "experiments/us_label_check.py": {
+      "sha256": "cd01608a5b1de009185bd6f2353131dd02769a899a76f57eef37996efbe37faf",
+      "source_sha256": "cd01608a5b1de009185bd6f2353131dd02769a899a76f57eef37996efbe37faf",
+      "transformations": []
+    },
+    "experiments/us_label_check_mini.py": {
+      "sha256": "9dfd9ec273a877ab5fddb820292c981fa44e068da9626b9568e0e39cdfa234e5",
+      "source_sha256": "9dfd9ec273a877ab5fddb820292c981fa44e068da9626b9568e0e39cdfa234e5",
+      "transformations": []
+    },
+    "make_tables.py": {
+      "sha256": "ec0a5041fc8bc1d6c96443455cfb07efb492274bb17ed8c01fd97d5a57c08445"
+    },
+    "manuscript/shared/control_warnings.py": {
+      "sha256": "39d271b9de02cb2f7c793348bf23af01bb755d26860e1448790aaf2a50f85114",
+      "source_sha256": "39d271b9de02cb2f7c793348bf23af01bb755d26860e1448790aaf2a50f85114",
+      "transformations": []
+    },
+    "manuscript/shared/make_critical.py": {
+      "sha256": "b8092b16f03bfbecc1cc73b680705a09f1af20055960d9e3c22321b877a6f4b1",
+      "source_sha256": "b8092b16f03bfbecc1cc73b680705a09f1af20055960d9e3c22321b877a6f4b1",
+      "transformations": []
+    },
+    "manuscript/shared/make_encompassing.py": {
+      "sha256": "13c50bb27ab2d5a7c7766cb2a4c556ef3e5088f91e0374e40d122757271220fd",
+      "source_sha256": "e443342abde9829fa12b2b41369590240bfaf34a9fef6e37515358f3cfc30f89",
+      "transformations": [
+        "working names of files, modules and layouts replaced with neutral names"
+      ]
+    },
+    "manuscript/shared/make_gpt55.py": {
+      "sha256": "0d704780d734f00ca8ffb6ddd925effc80278d1c24bb26b039e814e73c67104f",
+      "source_sha256": "0d704780d734f00ca8ffb6ddd925effc80278d1c24bb26b039e814e73c67104f",
+      "transformations": []
+    },
+    "manuscript/shared/make_heldout.py": {
+      "sha256": "0d626dd220fdcd11f6cdaabab860541289de6dfafed5f914ec00f87d1793baf7",
+      "source_sha256": "e7c38d7e44025c38a3453d8ede0fd9d202d2bee75629b543e34e0241f5fa044e",
+      "transformations": [
+        "working names of files, modules and layouts replaced with neutral names"
+      ]
+    },
+    "manuscript/shared/make_matched_fwl.py": {
+      "sha256": "2d5b1c206d9e46e1a62e7a9dbb0ed330f460d609dbafbdf43cd128340a5d7838",
+      "source_sha256": "3786246cc65e017fa5070d3de585dcbd35c693a03c8b584e6a75ea6fece2df8b",
+      "transformations": [
+        "working names of files, modules and layouts replaced with neutral names"
+      ]
+    },
+    "manuscript/shared/make_procedure.py": {
+      "sha256": "12ec8d5a83b235665f33b5d4a39257c81983591a851e71fdd7319b0f02007701",
+      "source_sha256": "12ec8d5a83b235665f33b5d4a39257c81983591a851e71fdd7319b0f02007701",
+      "transformations": []
+    },
+    "manuscript/shared/make_revision.py": {
+      "sha256": "6e02717c6fa76ab4bfe9a01df709e2f56e9c8fefa5a68de18cc95b1e9a5fe4c7",
+      "source_sha256": "3e640b7fb04b3484e0641fb62b906e16b7767686f62f48834a0ec58930ef3e3b",
+      "transformations": [
+        "working names of files, modules and layouts replaced with neutral names"
+      ]
+    },
+    "manuscript/shared/make_supplement.py": {
+      "sha256": "28aded8271a14c47b0690fc005b925167c3609bf00f373ec67ad68474cb89ac7",
+      "source_sha256": "e7017a507cb081cbcfe7c6e5a8d5c72e5a2d8dcdafa00f9d95cf90031f8c2b8b",
+      "transformations": [
+        "working names of files, modules and layouts replaced with neutral names"
+      ]
+    },
+    "manuscript/shared/make_tables.py": {
+      "sha256": "1d11e1cfef1f364ac6181348fc93f5dc465683d14c971149fcd5f532182f41ba",
+      "source_sha256": "1d11e1cfef1f364ac6181348fc93f5dc465683d14c971149fcd5f532182f41ba",
+      "transformations": []
+    },
+    "manuscript/shared/tablefmt.py": {
+      "sha256": "d792f72f03ca22310cccb2fbcb4c5e5d8ac305b799d40d82d446628ed3d76f19",
+      "source_sha256": "2b8f8a7b103934da5bbe647908a89212f6fba72b4ff5ef44ccad20adf7996010",
+      "transformations": [
+        "working names of files, modules and layouts replaced with neutral names"
+      ]
+    },
+    "reproduce_fixed.py": {
+      "sha256": "1de7f828bf73281fc13a9f2dc63c7570f0da572c31c30bdf512775f5e85b323f"
+    },
+    "rescore.py": {
+      "sha256": "f6cd8bd9f418cedb7b0be44b5b7e8964312b35bc760b579c7dc04412c952b2e9"
+    },
+    "results/closed-contrasts-20261203.json": {
+      "sha256": "ec515661ad100119f834286de4d7517818079dfe3855548509c5bbf4d6e90849",
+      "source_sha256": "ec515661ad100119f834286de4d7517818079dfe3855548509c5bbf4d6e90849",
+      "transformations": []
+    },
+    "results/critical-review-20261115-checked.json": {
+      "sha256": "1df93dcf217070d391e177bd7b60d46c8dab72fcec6797c47cc940467ff9daab",
+      "source_sha256": "f8a61204db7508071c5e8c80c1837d6e22a611e2a49c1c74824f1a3457c8306e",
+      "transformations": [
+        "external input paths and direct Git revision identifiers replaced with anonymous placeholders"
+      ]
+    },
+    "results/critical-review-20261115.json": {
+      "sha256": "43c9a6c8321b4c4ed355194a79130348c8a7ae4f973ed3d5b4a1e9769de01211",
+      "source_sha256": "fae4ea58dc6434f01c2f349d09a8b4cd0317098aa79cd67bd9bcce4f19d66f19",
+      "transformations": [
+        "external input paths and direct Git revision identifiers replaced with anonymous placeholders"
+      ]
+    },
+    "results/daily-change-20261124.json": {
+      "sha256": "d7470624f470987af28c476a21fa2410d6a9cc0554faa7e31d1662b737d76f95",
+      "source_sha256": "d7470624f470987af28c476a21fa2410d6a9cc0554faa7e31d1662b737d76f95",
+      "transformations": []
+    },
+    "results/encompassing-calibration-20261114.json": {
+      "sha256": "4e8a4b349fdfe4147cd87bfe12eebe6d53a9d7b55b5b98c860a4f1a24473e40f",
+      "source_sha256": "4e8a4b349fdfe4147cd87bfe12eebe6d53a9d7b55b5b98c860a4f1a24473e40f",
+      "transformations": []
+    },
+    "results/encompassing-calibration-dc-20261124.json": {
+      "sha256": "fec67dc09cc6a29d56044cb7a2397855542a7a5e119ae2e6f85917780c788aad",
+      "source_sha256": "fec67dc09cc6a29d56044cb7a2397855542a7a5e119ae2e6f85917780c788aad",
+      "transformations": []
+    },
+    "results/encompassing-gpt55-20261123.json": {
+      "sha256": "c8e02c9e73b0022a1c7967e297e2a68247ecf6d6a14d5c0dcd46571906fc7fbd",
+      "source_sha256": "c8e02c9e73b0022a1c7967e297e2a68247ecf6d6a14d5c0dcd46571906fc7fbd",
+      "transformations": []
+    },
+    "results/encompassing-main-20261114.json": {
+      "sha256": "8c083ec2a517f1800dc3dcee3a45ec39992b8b5e67c9fcf568264a4358eb6c32",
+      "source_sha256": "8c083ec2a517f1800dc3dcee3a45ec39992b8b5e67c9fcf568264a4358eb6c32",
+      "transformations": []
+    },
+    "results/encompassing-robustness-20261114.json": {
+      "sha256": "33b61d1d6eaf8e839fe87914df4c31408ab328d0eda52858b73c1770a4012574",
+      "source_sha256": "33b61d1d6eaf8e839fe87914df4c31408ab328d0eda52858b73c1770a4012574",
+      "transformations": []
+    },
+    "results/gpt55-sensitivity-20261206.json": {
+      "sha256": "d079bb68f5c71d50ce4821d2a7ff5b8942145f82df5a52dcfb366b8ee60523fe",
+      "source_sha256": "58d94896b30a286700f576ccd0c5926f232e72b6f831e3c7a0f656ed7ee53bd5",
+      "transformations": [
+        "external input paths and direct Git revision identifiers replaced with anonymous placeholders",
+        "working names of files, modules and layouts replaced with neutral names"
+      ]
+    },
+    "results/heldout-dates-20261116.json": {
+      "sha256": "02a11bdd48d2c53c50228a3b71013a54f9acb3cce06be8f30f86a7c28c525b7a",
+      "source_sha256": "e12568e4d6e367737331434b6d0d75fb1c4a4ff18d38f47996a71c2e32201ef7",
+      "transformations": [
+        "external input paths and direct Git revision identifiers replaced with anonymous placeholders"
+      ]
+    },
+    "results/matched-fwl-20261117.json": {
+      "sha256": "82668118a718274d348b3869012b01a22d0530a0224a853e0d58aca8b038b95b",
+      "source_sha256": "82668118a718274d348b3869012b01a22d0530a0224a853e0d58aca8b038b95b",
+      "transformations": []
+    },
+    "results/matched-fwl-extra-20261124.json": {
+      "sha256": "91623df7bb5ee16939f9e8c08d48e3dd2ad07f061329738ea5d6c3288fa0ab46",
+      "source_sha256": "91623df7bb5ee16939f9e8c08d48e3dd2ad07f061329738ea5d6c3288fa0ab46",
+      "transformations": []
+    },
+    "results/rcrt-factors-20261111.json": {
+      "sha256": "f1379d99d1d0dccb9ad0703ec3c707a3879559591cb944455849af0b0b31029c",
+      "source_sha256": "178a5bc47233bb712999e3bc7b427a8c14ffb3f48da4bab2749886d689764a87",
+      "transformations": []
+    },
+    "results/rcrt-figure-blocks-20261111.json": {
+      "sha256": "d8cafca8eaf1c7790ae49ba44870a7ec61015e62a8a4ee247479f45b90cf14fe",
+      "source_sha256": "d8cafca8eaf1c7790ae49ba44870a7ec61015e62a8a4ee247479f45b90cf14fe",
+      "transformations": []
+    },
+    "results/revision-20261116-checked.json": {
+      "sha256": "f46b6ae8ae3aa5105b5eeb385cadf92ae63c45521bc3d948dfc5d53f09a0583e",
+      "source_sha256": "6254851fa9000bfb8f76600600ac4ad39cbf0b633f3d839be6920170db7bca60",
+      "transformations": [
+        "external input paths and direct Git revision identifiers replaced with anonymous placeholders",
+        "working names of files, modules and layouts replaced with neutral names"
+      ]
+    },
+    "results/us-label-check-20261114.json": {
+      "sha256": "da6687efc52c517d12c4657d999bf36a86c0f3f4c9c211a4229d0d970cca67a0",
+      "source_sha256": "da6687efc52c517d12c4657d999bf36a86c0f3f4c9c211a4229d0d970cca67a0",
+      "transformations": []
+    },
+    "results/us-label-check-mini-20261115.json": {
+      "sha256": "c4fb80f8358af6806b090de39a230329c3691d909cfa7e7d96feef139f566cb2",
+      "source_sha256": "c4fb80f8358af6806b090de39a230329c3691d909cfa7e7d96feef139f566cb2",
+      "transformations": []
+    },
+    "smoke.py": {
+      "sha256": "e2c913773c7287146ab2c3a3637b518cd6d90b4bbc6614a5dacbb1a05d4506f4"
+    }
+  }
+}
