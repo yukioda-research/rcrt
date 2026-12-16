@@ -21,3 +21,7 @@ if __name__ == "__main__":
     run_mod("heldout", "make_heldout.py")
     run_mod("matched_fwl", "make_matched_fwl.py")
     run_mod("supplement", "make_supplement.py")
+    # After the tables, which cite the model cards. The reproduction package copies the generators without the
+    # manuscript text or this check, so it runs only in the manuscript.
+    if (HERE / "citation_order.py").is_file():
+        run_mod("citation_order", "citation_order.py")

@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "public_release_authorized": false,
+  "public_release_authorized": true,
   "reference_series_included": false,
   "reference_values_in_figure_example": 42,
   "raw_provider_responses_included": false,
@@ -182,8 +182,8 @@
       ]
     },
     "manuscript/shared/make_tables.py": {
-      "sha256": "1d11e1cfef1f364ac6181348fc93f5dc465683d14c971149fcd5f532182f41ba",
-      "source_sha256": "1d11e1cfef1f364ac6181348fc93f5dc465683d14c971149fcd5f532182f41ba",
+      "sha256": "e22fca170e1b762434fe7301bf345c04641cb980b5c5c7f08feb559bd1798ae9",
+      "source_sha256": "e22fca170e1b762434fe7301bf345c04641cb980b5c5c7f08feb559bd1798ae9",
       "transformations": []
     },
     "manuscript/shared/tablefmt.py": {
