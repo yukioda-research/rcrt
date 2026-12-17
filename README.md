@@ -20,11 +20,17 @@
 
 Not included: the reference yield series (apart from the two 21-day example blocks plotted in one figure, in
 `results/rcrt-figure-blocks-20261111.json`), raw provider responses, request and batch identifiers, cost ledgers,
-credentials and the manuscript PDF. The answers are stored without the reference values or the
-errors against them. The example values are from the Ministry of Finance, Japan (JGB interest rate information)
+credentials and the manuscript PDF. The figure file pairs 21 reference yields with 21 model answers for each of Japan and the
+United States. When present, the separate answer stores omit reference values and individual errors. The example values are from the Ministry of Finance, Japan (JGB interest rate information)
 and from the Board of Governors of the Federal Reserve System (H.15 release, series DGS10, retrieved from FRED,
 Federal Reserve Bank of St. Louis); they are reproduced under the terms of those sources (Public Data License 1.0
 of the Government of Japan; public-domain information of the Board) and are not covered by `LICENSE`.
+
+Euronext Paris administers the French TEC 10 index. This repository does not distribute its values.
+Readers who obtain them through Banque de France Webstat must follow the
+[Webstat terms (section 2)](https://webstat.banque-france.fr/fr/mentions-legales/).
+Redistribution, sublicensing and commercial use of the index values require prior written permission
+from Euronext Paris. The MIT License does not cover third-party reference data.
 
 ## 1. Check without any data
 
@@ -51,7 +57,7 @@ holds no model answers apart from those of one model in the two example blocks; 
 from the corresponding author on reasonable request, and `rescore.py` stops when `inputs/` is absent. Retrieving
 the reference series does not need `inputs/`.
 
-The four reference series are public and are retrieved by the reader:
+Readers obtain the four reference series directly from their sources:
 
     python experiments/reference_fetch.py fetch --output NEW_REFERENCE_DIR --webstat-key-env WEBSTAT_API_KEY
 
