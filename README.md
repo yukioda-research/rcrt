@@ -20,8 +20,10 @@
 
 Not included: the reference yield series (apart from the two 21-day example blocks plotted in one figure, in
 `results/rcrt-figure-blocks-20261111.json`), raw provider responses, request and batch identifiers, cost ledgers,
-credentials and the manuscript PDF. The figure file pairs 21 reference yields with 21 model answers for each of Japan and the
-United States. When present, the separate answer stores omit reference values and individual errors. The example values are from the Ministry of Finance, Japan (JGB interest rate information)
+credentials and the manuscript PDF. The figure file pairs 21 reference yields with 21 model answers for each of
+Japan and the United States. The manifest flag `parsed_model_answers_included` refers only to the separate
+answer stores, which omit reference values and individual errors. The example values are from the
+Ministry of Finance, Japan (JGB interest rate information)
 and from the Board of Governors of the Federal Reserve System (H.15 release, series DGS10, retrieved from FRED,
 Federal Reserve Bank of St. Louis); they are reproduced under the terms of those sources (Public Data License 1.0
 of the Government of Japan; public-domain information of the Board) and are not covered by `LICENSE`.
@@ -57,7 +59,7 @@ holds no model answers apart from those of one model in the two example blocks; 
 from the corresponding author on reasonable request, and `rescore.py` stops when `inputs/` is absent. Retrieving
 the reference series does not need `inputs/`.
 
-Readers obtain the four reference series directly from their sources:
+Readers can reconstruct the four reference series using data from the sources below:
 
     python experiments/reference_fetch.py fetch --output NEW_REFERENCE_DIR --webstat-key-env WEBSTAT_API_KEY
 
