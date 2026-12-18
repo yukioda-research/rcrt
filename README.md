@@ -6,7 +6,7 @@ yields after removing movements captured by annual, monthly or weekly reconstruc
 
 ## Paper
 
-- Article: Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields
+- Article: [Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields](https://arxiv.org/abs/2612.27852) (arXiv:2612.27852)
 - Authors: Yuki Oda, Kiyoshi Izumi
 - Corresponding author: Yuki Oda, Department of Systems Innovation, School of Engineering, The University of Tokyo
   (yukioda@g.ecc.u-tokyo.ac.jp)
@@ -133,7 +133,11 @@ stored in `results/revision-20261116-checked.json`.
 @misc{oda2026rcrt,
   author = {Oda, Yuki and Izumi, Kiyoshi},
   title  = {Beyond Numerical Accuracy: Assessing the Temporal Resolution of {LLM} Recall in Government Bond Yields},
-  year   = {2026}
+  year   = {2026},
+  eprint = {2612.27852},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url    = {https://arxiv.org/abs/2612.27852}
 }
 ```
 
